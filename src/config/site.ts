@@ -21,7 +21,7 @@ export const siteConfig = {
    * routes; honest dates beat `new Date()` (which would tell crawlers
    * "everything was edited just now" on every crawl).
    */
-  lastReviewedISO: "2026-11-07",
+  lastReviewedISO: "2026-12-12",
   /**
    * Bumped specifically when public/resume/*.pdf is replaced. Sitemap
    * reports this for /resume so search engines recrawl when the PDF
