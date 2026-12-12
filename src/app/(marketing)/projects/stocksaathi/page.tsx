@@ -84,7 +84,9 @@ export default function StockSaathiPage() {
           <dl className="grid max-w-3xl grid-cols-2 gap-4 sm:grid-cols-3">
             <div className="flex flex-col gap-1">
               <dt data-ss-section-number>Signups</dt>
-              <dd className="text-3xl font-semibold text-[var(--color-fg)] tabular-nums">10,000+</dd>
+              <dd className="text-3xl font-semibold text-[var(--color-fg)] tabular-nums">
+                10,000+
+              </dd>
             </div>
             <div className="flex flex-col gap-1">
               <dt data-ss-section-number>Have placed a trade</dt>
